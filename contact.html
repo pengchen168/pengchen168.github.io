@@ -314,7 +314,7 @@
             <span class="avail-badge green">Available</span>
           </div>
           <div class="avail-item">
-            <span>Structural Engineering</span>
+            <span>Structural Engineering &amp; Steel Detailing</span>
             <span class="avail-badge green">Available</span>
           </div>
           <div class="avail-item">
@@ -333,7 +333,7 @@
         <h3>Project Inquiry</h3>
         <p class="form-subhead">Tell us about your project — we'll follow up with a proposed scope and fee.</p>
 
-        <form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+        <form style="scroll-margin-top:100px" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
           <input type="hidden" name="access_key" value="5ac7216f-e297-4862-934c-e6acef960009"/>
           <input type="hidden" name="subject" value="New Project Inquiry — Polaris Bridge Engineering Website"/>
           <input type="hidden" name="from_name" value="Polaris Bridge Engineering Website"/>
@@ -369,6 +369,9 @@
               <option value="inspection">Bridge Inspection</option>
               <option value="load-rating">Load Rating</option>
               <option value="structural">Structural Engineering</option>
+              <option value="steel">Steel Design, Connections &amp; Detailing</option>
+              <option value="bim">BIM Coordination &amp; Quantity Verification</option>
+              <option value="pemb">PEMB Design &amp; Supplier Coordination</option>
               <option value="shoring">Shoring / Jacking / Construction Support</option>
               <option value="teaming">DBE/MBE Teaming Opportunity</option>
               <option value="other">Other / Not Sure</option>
@@ -468,6 +471,7 @@
           <li><a href="services.html#bridge">Bridge Design</a></li>
           <li><a href="services.html#inspection">Bridge Inspection</a></li>
           <li><a href="services.html#structural">Structural Engineering</a></li>
+          <li><a href="services.html#steel">Steel Design &amp; Detailing</a></li>
           <li><a href="services.html#construction">Shoring &amp; Jacking</a></li>
         </ul>
       </div>
@@ -526,5 +530,8 @@ contactForm.addEventListener('submit', async function (event) {
 });
 </script>
 
-</body>
+<script>
+{const choice=new URLSearchParams(location.search).get('service');
+if(['steel','bim','pemb'].includes(choice))document.querySelector('#contact-form select[name=service]').value=choice;}
+</script></body>
 </html>

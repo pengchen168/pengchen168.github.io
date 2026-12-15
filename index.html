@@ -218,7 +218,20 @@
   .hero-logo { width: 90px; }
 }
 </style>
-</head>
+<style>
+.pb-steel{background:var(--primary-dark);scroll-margin-top:72px}
+.pb-steel .btn-primary{color:var(--primary-dark)}
+.pb-row{max-width:1200px;margin:auto;display:grid;grid-template-columns:1.35fr 1fr;align-items:center;gap:5%;padding:44px 32px}
+.pb-row h2{color:white;margin:10px 0 16px;line-height:1.1}
+.pb-row p{color:#e0efff;max-width:62ch;margin-bottom:22px}
+.pb-row small,.pb-items small{font:600 12px 'IBM Plex Mono',monospace;letter-spacing:.12em;color:#ffd16c}
+.pb-items{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));max-width:1200px;margin:auto;padding:52px 32px;gap:36px}
+.pb-items article{border-top:2px solid #ccd9ec;padding-top:15px}
+.pb-items small{color:var(--primary)}
+.pb-items h3{color:var(--primary-dark);font-size:1.5rem;line-height:1.15;margin:10px 0}
+.pb-items p{font-size:.95rem;line-height:1.7}
+@media(max-width:740px){.pb-row{grid-template-columns:1fr;gap:20px;padding:36px 20px}.pb-row svg{max-width:350px;justify-self:center}.pb-items{padding:36px 20px}.pb-row .btn{white-space:normal}}
+</style></head>
 <body>
 
 <!-- Navigation -->
@@ -298,6 +311,16 @@
   </div>
 </div>
 
+<section id="steel" class="pb-steel"><div class="pb-row"><div><small>STEEL ENGINEERING</small>
+<h2>Structural Steel Design &amp; Detailing</h2>
+<p>From connection calculations to Tekla shop and erection drawings, we help fabricators and contractors coordinate steelwork with other trades and plan releases around the erection schedule.</p>
+<a class="btn btn-primary" href="services.html#steel">Explore Steel Services →</a></div><svg viewBox="0 0 440 255" role="img" aria-label="Schematic of a steel portal frame building with braced bays" style="width:100%">
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#fff" opacity=".10"/></pattern></defs>
+<rect width="440" height="255" fill="url(#grid)"/>
+<g fill="none" stroke="#a9d7ff" stroke-width="1.5">
+<g transform="translate(168 -60)"><path d="M38 188V95L143 71L248 132V225" stroke="#a9d7ff" stroke-width="4"/><path d="M29 188h18m192 37h18M38 188L248 225"/></g><g transform="translate(112 -40)"><path d="M38 188V95L143 71L248 132V225" stroke="#a9d7ff" stroke-width="4"/><path d="M29 188h18m192 37h18M38 188L248 225"/></g><g transform="translate(56 -20)"><path d="M38 188V95L143 71L248 132V225" stroke="#a9d7ff" stroke-width="4"/><path d="M29 188h18m192 37h18M38 188L248 225"/></g><g transform="translate(0 0)"><path d="M38 188V95L143 71L248 132V225" stroke="#ffd16c" stroke-width="4"/><path d="M29 188h18m192 37h18M38 188L248 225"/></g>
+<path d="M38 188l168-60M38 95L206 35M143 71L311 11M248 132L416 72M248 225L416 165M248 179L416 119M248 225L304 112M248 132L304 205M360 185L416 72M360 92L416 165M73 87L241 27M108 79L276 19M178 91L346 31M213 112L381 52"/>
+</g></svg></div></section>
 <!-- Why Choose Us -->
 <section class="section">
   <div class="section-inner">
@@ -387,6 +410,7 @@
           <li><a href="services.html#bridge">Bridge Design</a></li>
           <li><a href="services.html#inspection">Bridge Inspection</a></li>
           <li><a href="services.html#structural">Structural Engineering</a></li>
+          <li><a href="services.html#steel">Steel Design &amp; Detailing</a></li>
           <li><a href="services.html#commercial">Commercial Building</a></li>
           <li><a href="services.html#construction">Shoring &amp; Jacking</a></li>
         </ul>
