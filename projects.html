@@ -7,9 +7,9 @@
 <title>Bridge &amp; Structural Engineering Experience | Polaris Bridge Engineering</title>
 <meta name="description" content="Explore selected bridge design, rehabilitation, inspection, load-rating, transit, airport, and structural engineering experience led by Peng Chen, P.E."/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link crossorigin="" href="https://fonts.gstatic.com"/>
+<link rel="preconnect" crossorigin href="https://fonts.gstatic.com"/>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&amp;family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,400&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="styles.css"/>
+<link rel="stylesheet" href="styles.css?v=steel1"/>
 <style>
 .projects-grid {
   display: grid;
@@ -97,10 +97,11 @@
 <nav class="navbar">
   <div class="nav-container">
     <a href="index.html" class="nav-logo"><img src="polaris_logo.png" alt="Polaris Bridge Engineering LLC"/></a>
-    <button class="nav-toggle" onclick="this.nextElementSibling.classList.toggle('open')" aria-label="Menu">☰</button>
-    <ul class="nav-menu">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" onclick="this.setAttribute('aria-expanded',this.nextElementSibling.classList.toggle('open'))" aria-label="Menu">☰</button>
+    <ul id="main-nav" class="nav-menu">
       <li><a href="index.html">Home</a></li>
       <li><a href="services.html">Services</a></li>
+      <li><a href="steel-detailing.html">Steel Detailing</a></li>
       <li><a href="about.html">About</a></li>
       <li><a href="projects.html" class="active">Projects</a></li>
       <li><a href="contact.html" class="nav-cta">Contact</a></li>
@@ -239,7 +240,7 @@
     <div class="footer-grid">
       <div>
         <div class="footer-logo"><img src="polaris_logo.png" alt="Polaris Bridge Engineering"/></div>
-        <p class="footer-desc">Civil and structural engineering consulting specializing in bridge design, rehabilitation, load rating, and infrastructure projects across the Mid-Atlantic and Northeast.</p>
+        <p class="footer-desc">Bridge and structural engineering, steel detailing and BIM coordination across the Mid-Atlantic and Northeast.</p>
       </div>
       <div class="footer-col">
         <h4>Navigation</h4>
@@ -257,12 +258,13 @@
           <li><a href="services.html#bridge">Bridge Design</a></li>
           <li><a href="services.html#inspection">Bridge Inspection</a></li>
           <li><a href="services.html#structural">Structural Engineering</a></li>
-          <li><a href="services.html#steel">Steel Design &amp; Detailing</a></li>
+          <li><a href="steel-detailing.html">Steel Detailing &amp; BIM</a></li>
           <li><a href="services.html#construction">Shoring &amp; Jacking</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h4>Contact</h4>
+        <div class="footer-contact-item office-location">Vienna, VA 22182</div>
         <div class="footer-contact-item">📞 <a href="tel:7324917038">(732) 491-7038</a></div>
         <div class="footer-contact-item">✉️ <a href="mailto:info@polarisbridgeengineering.com">info@polarisbridgeengineering.com</a></div>
       </div>

@@ -4,11 +4,11 @@
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Contact | Polaris Bridge Engineering LLC</title>
-<meta name="description" content="Contact Polaris Bridge Engineering LLC for bridge design, inspection, load rating, and structural engineering inquiries. Licensed PE — VA, MD, DC, NY, NJ."/>
+<meta name="description" content="Contact Polaris Bridge Engineering in Vienna, VA 22182 for bridge engineering, steel detailing, Tekla modeling, BIM coordination and PEMB services."/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link crossorigin="" href="https://fonts.gstatic.com"/>
+<link rel="preconnect" crossorigin href="https://fonts.gstatic.com"/>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="styles.css"/>
+<link rel="stylesheet" href="styles.css?v=steel1"/>
 <style>
 .contact-layout {
   display: grid;
@@ -19,7 +19,26 @@
 @media (max-width: 900px) {
   .contact-layout { grid-template-columns: 1fr; gap: 40px; }
 }
-.contact-sidebar {}
+.office-city { margin: 6px 0 30px; color: #34536e; font-size: 1.07rem; }
+.contact-layout > *, .contact-info-item > div, .form-row > * { min-width: 0; overflow-wrap: anywhere; }
+#contact-form { scroll-margin-top: 252px; }
+.contact-layout .section-label { color: var(--primary); }
+.contact-layout .contact-info-block { background:#134e8c; padding:26px; margin-bottom:20px; }
+.contact-layout .contact-info-block h4 { color: #ffda75 !important; }
+.contact-layout .contact-info-item { color:#f3f7ff; margin:0; }
+.contact-layout .contact-info-item + .contact-info-item { margin-top:12px; }
+.contact-layout .contact-info-block a { overflow-wrap:anywhere; }
+.contact-layout .contact-info-item a:hover { text-decoration: underline; }
+.contact-layout select { padding-right: 30px; }
+.contact-layout .avail-item { gap: 12px; }
+.contact-layout .avail-badge { flex-shrink: 0; }
+@media(max-width: 500px) {
+  .contact-layout .avail-card, .contact-layout .contact-info-block {padding: 22px 16px;}
+  .contact-layout .contact-info-item {font-size:.84rem;gap:7px;}
+  .contact-layout .contact-info-item > span {display:none;}
+  .contact-layout .avail-item {flex-direction: column;align-items: flex-start;gap: 5px;}
+  .contact-layout select {font-size: .825rem;}
+}
 .contact-info-block {
   margin-bottom: 36px;
 }
@@ -229,10 +248,11 @@
 <nav class="navbar">
   <div class="nav-container">
     <a href="index.html" class="nav-logo"><img src="polaris_logo.png" alt="Polaris Bridge Engineering LLC"/></a>
-    <button class="nav-toggle" onclick="this.nextElementSibling.classList.toggle('open')" aria-label="Menu">☰</button>
-    <ul class="nav-menu">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" onclick="this.setAttribute('aria-expanded',this.nextElementSibling.classList.toggle('open'))" aria-label="Menu">☰</button>
+    <ul id="main-nav" class="nav-menu">
       <li><a href="index.html">Home</a></li>
       <li><a href="services.html">Services</a></li>
+      <li><a href="steel-detailing.html">Steel Detailing</a></li>
       <li><a href="about.html">About</a></li>
       <li><a href="projects.html">Projects</a></li>
       <li><a href="contact.html" class="nav-cta active">Contact</a></li>
@@ -257,7 +277,8 @@
       <!-- Left: Info -->
       <div>
         <span class="section-label">Direct Contact</span>
-        <h2 style="margin-bottom:32px;">Let's Work Together</h2>
+        <h2>Let's Work Together</h2>
+        <p class="office-city">Vienna, VA 22182</p>
 
         <div class="contact-info-block">
           <h4>Phone</h4>
@@ -277,7 +298,7 @@
 
         <div class="contact-info-block">
           <h4>Service Area</h4>
-          <p style="font-size:0.88rem;color:rgba(255,255,255,0.88);margin-bottom:14px;">PE licensed and actively serving clients in the following states:</p>
+          <p style="font-size:0.88rem;margin-bottom:14px;">PE licensed and actively serving clients in the following states:</p>
           <div class="service-area-badges">
             <span class="state-badge primary">Virginia</span>
             <span class="state-badge primary">Maryland</span>
@@ -285,7 +306,7 @@
             <span class="state-badge primary">New York</span>
             <span class="state-badge primary">New Jersey</span>
           </div>
-          <p style="font-size:0.8rem;color:rgba(255,255,255,0.75);margin-top:12px;">Projects in other states considered case-by-case with appropriate licensure coordination.</p>
+          <p style="font-size:0.8rem;margin-top:12px;">Projects in other states considered case-by-case with appropriate licensure coordination.</p>
         </div>
 
         <div class="contact-info-block">
@@ -333,53 +354,53 @@
         <h3>Project Inquiry</h3>
         <p class="form-subhead">Tell us about your project — we'll follow up with a proposed scope and fee.</p>
 
-        <form style="scroll-margin-top:100px" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+        <form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
           <input type="hidden" name="access_key" value="5ac7216f-e297-4862-934c-e6acef960009"/>
           <input type="hidden" name="subject" value="New Project Inquiry — Polaris Bridge Engineering Website"/>
           <input type="hidden" name="from_name" value="Polaris Bridge Engineering Website"/>
           <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none;"/>
           <div class="form-row">
             <div class="form-group">
-              <label>First Name <span class="form-required">*</span></label>
-              <input type="text" name="first_name" required placeholder="Jane"/>
+              <label for="inquiry-first_name">First Name <span class="form-required">*</span></label>
+              <input id="inquiry-first_name" type="text" name="first_name" required placeholder="Jane"/>
             </div>
             <div class="form-group">
-              <label>Last Name <span class="form-required">*</span></label>
-              <input type="text" name="last_name" required placeholder="Smith"/>
+              <label for="inquiry-last_name">Last Name <span class="form-required">*</span></label>
+              <input id="inquiry-last_name" type="text" name="last_name" required placeholder="Smith"/>
             </div>
           </div>
           <div class="form-group">
-            <label>Company / Agency</label>
-            <input type="text" name="company" placeholder="VDOT, HDR, Henrico County..."/>
+            <label for="inquiry-company">Company / Agency</label>
+            <input id="inquiry-company" type="text" name="company" placeholder="VDOT, HDR, Henrico County..."/>
           </div>
           <div class="form-group">
-            <label>Email <span class="form-required">*</span></label>
-            <input type="email" name="email" required placeholder="jsmith@agency.gov"/>
+            <label for="inquiry-email">Email <span class="form-required">*</span></label>
+            <input id="inquiry-email" type="email" name="email" required placeholder="jsmith@agency.gov"/>
           </div>
           <div class="form-group">
-            <label>Phone</label>
-            <input type="tel" name="phone" placeholder="(555) 123-4567"/>
+            <label for="inquiry-phone">Phone</label>
+            <input id="inquiry-phone" type="tel" name="phone" placeholder="(555) 123-4567"/>
           </div>
           <div class="form-group">
-            <label>Service Needed</label>
-            <select name="service">
+            <label for="inquiry-service">Service Needed</label>
+            <select id="inquiry-service" name="service">
               <option value="" disabled selected>Select a service…</option>
               <option value="bridge-design">Bridge Design</option>
               <option value="bridge-rehab">Bridge Rehabilitation</option>
               <option value="inspection">Bridge Inspection</option>
               <option value="load-rating">Load Rating</option>
               <option value="structural">Structural Engineering</option>
-              <option value="steel">Steel Design, Connections &amp; Detailing</option>
-              <option value="bim">BIM Coordination &amp; Quantity Verification</option>
-              <option value="pemb">PEMB Design &amp; Supplier Coordination</option>
+              <option value="steel">Steel Design &amp; Tekla Detailing</option>
+              <option value="bim">BIM &amp; Quantity Checks</option>
+              <option value="pemb">PEMB Design &amp; Coordination</option>
               <option value="shoring">Shoring / Jacking / Construction Support</option>
               <option value="teaming">DBE/MBE Teaming Opportunity</option>
               <option value="other">Other / Not Sure</option>
             </select>
           </div>
           <div class="form-group">
-            <label>State / Location</label>
-            <select name="state">
+            <label for="inquiry-state">State / Location</label>
+            <select id="inquiry-state" name="state">
               <option value="" disabled selected>Select a state…</option>
               <option value="VA">Virginia</option>
               <option value="MD">Maryland</option>
@@ -390,8 +411,8 @@
             </select>
           </div>
           <div class="form-group">
-            <label>Project Description <span class="form-required">*</span></label>
-            <textarea name="message" required placeholder="Brief description of project scope, location, estimated schedule, and how we can help…"></textarea>
+            <label for="inquiry-message">Project Description <span class="form-required">*</span></label>
+            <textarea id="inquiry-message" name="message" required placeholder="Brief description of project scope, location, estimated schedule, and how we can help…"></textarea>
           </div>
           <button type="submit" class="form-submit-btn" id="submit-button">Send Inquiry →</button>
           <div class="form-error" id="form-error" role="alert" aria-live="polite"></div>
@@ -452,7 +473,7 @@
     <div class="footer-grid">
       <div>
         <div class="footer-logo"><img src="polaris_logo.png" alt="Polaris Bridge Engineering"/></div>
-        <p class="footer-desc">Civil and structural engineering consulting specializing in bridge design, rehabilitation, load rating, and infrastructure projects across the Mid-Atlantic and Northeast.</p>
+        <p class="footer-desc">Bridge and structural engineering, steel detailing and BIM coordination across the Mid-Atlantic and Northeast.</p>
         <a href="Polaris_Capability_Statement.pdf" class="btn btn-accent-outline" style="font-size:0.68rem;padding:8px 16px;" download>Download Capability Statement</a>
       </div>
       <div class="footer-col">
@@ -471,16 +492,17 @@
           <li><a href="services.html#bridge">Bridge Design</a></li>
           <li><a href="services.html#inspection">Bridge Inspection</a></li>
           <li><a href="services.html#structural">Structural Engineering</a></li>
-          <li><a href="services.html#steel">Steel Design &amp; Detailing</a></li>
+          <li><a href="steel-detailing.html">Steel Detailing &amp; BIM</a></li>
           <li><a href="services.html#construction">Shoring &amp; Jacking</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h4>Contact</h4>
+        <div class="footer-contact-item office-location">Vienna, VA 22182</div>
         <div class="footer-contact-item">📞 <a href="tel:7324917038">(732) 491-7038</a></div>
         <div class="footer-contact-item">✉️ <a href="mailto:info@polarisbridgeengineering.com">info@polarisbridgeengineering.com</a></div>
         <div class="footer-contact-item" style="flex-direction:column;gap:4px;">
-          <span>📍 Service Area:</span>
+          <span>Service area</span>
           <span>VA • MD • DC • NY • NJ</span>
         </div>
       </div>
@@ -532,6 +554,14 @@ contactForm.addEventListener('submit', async function (event) {
 
 <script>
 {const choice=new URLSearchParams(location.search).get('service');
-if(['steel','bim','pemb'].includes(choice))document.querySelector('#contact-form select[name=service]').value=choice;}
+if (['steel','bim','pemb'].includes(choice)) {
+  contactForm.elements.service.value=choice;
+  const prompts = {
+    steel: 'Tell us which steel packages you need, approximate tonnage and the first drawing release date.',
+    bim: 'Describe the models, trades to coordinate and your next review date.',
+    pemb: 'Describe the building size, intended use, supplier scope and bid date.'
+  };
+  document.querySelector('.form-subhead').textContent = prompts[choice];
+}}
 </script></body>
 </html>

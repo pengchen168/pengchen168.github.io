@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Steel Detailing &amp; Tekla BIM Modeling | Polaris Bridge Engineering</title>
+<meta name="description" content="Tekla Structures modeling, steel shop and erection drawings, connection design, clash detection and quantity checks for fabricators, erectors and contractors.">
+<link rel="canonical" href="https://www.polarisbridgeengineering.com/steel-detailing.html">
+<meta property="og:title" content="Steel Detailing &amp; Tekla BIM Modeling | Polaris Bridge Engineering">
+<meta property="og:description" content="Tekla Structures modeling, steel shop and erection drawings, connection design, clash detection and quantity checks for fabricators, erectors and contractors.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.polarisbridgeengineering.com/steel-detailing.html">
+<meta property="og:image" content="https://www.polarisbridgeengineering.com/steel-frame.webp">
+<meta property="og:image:alt" content="Illustration of a braced structural steel frame with stairs">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Structural Steel Detailing and BIM Modeling",
+  "url": "https://www.polarisbridgeengineering.com/steel-detailing.html",
+  "serviceType": [
+    "Structural steel detailing",
+    "Tekla Structures modeling",
+    "Shop and erection drawings",
+    "BIM coordination",
+    "Connection design",
+    "PEMB coordination"
+  ],
+  "provider": {
+    "@type": "Organization",
+    "name": "Polaris Bridge Engineering LLC",
+    "url": "https://www.polarisbridgeengineering.com/",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Vienna",
+      "addressRegion": "VA",
+      "postalCode": "22182"
+    }
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" crossorigin href="https://fonts.gstatic.com"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="styles.css?v=steel1"/>
+<link rel="stylesheet" href="steel.css">
+<script defer src="steel.js"></script>
+</head>
+<body class="page-offset">
+<a href="#main" class="skip-main">Skip to content</a>
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo">
+      <img src="polaris_logo.png" alt="Polaris Bridge Engineering LLC"/>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" onclick="this.setAttribute('aria-expanded',this.nextElementSibling.classList.toggle('open'))" aria-label="Menu">☰</button>
+    <ul id="main-nav" class="nav-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="steel-detailing.html" class="active" aria-current="page">Steel Detailing</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html" class="nav-cta">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+<main id="main">
+  <section class="sd-hero">
+    <div class="sd-width sd-split">
+      <div class="sd-intro">
+        <p class="sd-kicker">Structural steel services</p>
+        <h1>Steel Detailing<br><span>&amp; BIM Modeling</span></h1>
+        <p>Polaris builds Tekla Structures models and prepares shop and erection drawings for fabricators, erectors and general contractors. We follow your shop standards and plan drawing releases around your fabrication and erection dates.</p>
+        <div class="sd-links">
+          <a class="btn btn-primary" href="contact.html?service=steel#contact-form">Request a quote <span aria-hidden="true">→</span></a>
+          <a class="sd-link" href="#deliverables">View deliverables <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <figure class="sd-figure">
+        <div class="sd-scene">
+          <a href="steel-frame.webp" class="sd-zoom" aria-label="Enlarge steel frame illustration">
+            <img id="example-image" src="steel-frame.webp" width="1920" height="1440" fetchpriority="high" alt="Two-story steel frame with bracing, an access stair and two beams highlighted in gold">
+            <svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="6.6"/><path d="M15 15l6 6M10 7v6m-3-3h6"/></svg>
+          </a>
+        </div>
+        <div class="sd-options" role="group" aria-label="Choose a model illustration">
+          <a href="steel-frame.webp" aria-current="true" data-caption="Steel frame with bracing, stairs and highlighted beams" data-alt="Two-story steel frame with bracing, an access stair and two beams highlighted in gold">Steel frame</a>
+          <a href="steel-joint.webp" data-caption="Bolted beam-to-column connection" data-alt="Bolted connection angles in gold attach the light blue beam web to a dark blue column">Connection</a>
+          <a href="steel-coordination.webp" data-caption="Duct and pipe clearances below the framing" data-alt="A teal air duct and two pipes routed beneath the beams in a structural steel bay">MEP routing</a>
+        </div>
+        <figcaption aria-live="polite">Illustration · <span>Steel frame with bracing, stairs and highlighted beams</span></figcaption>
+      </figure>
+    </div>
+  </section>
+  <dialog class="sd-dialog" aria-labelledby="sd-enlarged-caption">
+    <button type="button" aria-label="Close enlarged view" autofocus>Close ×</button>
+    <img alt="" width="1920" height="1440">
+    <p id="sd-enlarged-caption"></p>
+  </dialog>
+  <section class="sd-width sd-section" id="deliverables" aria-labelledby="sd-package">
+    <p class="sd-kicker">Deliverables</p>
+    <h2 id="sd-package">What goes into a steel detailing package?</h2>
+    <div class="sd-catalog">
+      <article>
+        <h3>Tekla Structures models</h3>
+        <p>We model beams, columns, trusses, bracing, plates and fasteners. For stairs, rails, ladders and platforms, we check how the miscellaneous steel meets the main frame.</p>
+      </article>
+      <article>
+        <h3>Shop and assembly drawings</h3>
+        <p>Single-part and assembly drawings show piece marks, material grades, cut lengths, hole patterns, welds and finishes. We use your drawing templates, numbering conventions and shop preferences.</p>
+      </article>
+      <article>
+        <h3>Erection and anchor plans</h3>
+        <p>Plans, elevations and sections locate each assembly by grid, level and mark. Anchor rod plans show base plate orientation, offsets and elevations for coordination with the concrete team.</p>
+      </article>
+      <article>
+        <h3>Material lists and quantity checks</h3>
+        <p>We compare model counts, lengths and weights against the drawings and bid quantities by phase. We flag discrepancies and can provide advance material lists, bolt summaries and bills of material.</p>
+      </article>
+      <article>
+        <h3>Analysis and connection design</h3>
+        <p>When the project assigns connection design to our team, we review loads, support conditions and design criteria. We document calculations and details for bolted and welded connections for the project engineer’s review.</p>
+      </article>
+      <article>
+        <h3>Fabrication data</h3>
+        <p>We agree on file formats and naming with your shop before release. Where specified, the package can include DSTV/NC1 files for CNC processing, DXF plate profiles and an IFC model for coordination.</p>
+      </article>
+    </div>
+  </section>
+  <section class="sd-example" id="bim" aria-labelledby="sd-check">
+    <div class="sd-width sd-split">
+      <figure>
+        <img src="steel-coordination.webp" alt="An example steel bay with ductwork, hangers and piping running below the framing" loading="lazy" width="1920" height="1440">
+        <figcaption>Coordination example · Ductwork and piping below steel</figcaption>
+      </figure>
+      <div>
+        <p class="sd-kicker">BIM coordination &amp; clash detection</p>
+        <h2 id="sd-check">Will the duct clear the beam?</h2>
+        <p>We compare the steel model with architectural, concrete, mechanical, electrical and plumbing (MEP) models. A duct may clear a beam yet leave too little room for insulation, hangers or installation.</p>
+        <p>We mark the grid, elevation and affected pieces in a model view, then send a request for information (RFI) to the design team. Once the team confirms a solution, we update the model and affected drawings before release.</p>
+        <a class="sd-link" href="contact.html?service=bim#contact-form">Discuss a BIM coordination review <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+  <section class="sd-width sd-section sd-process" aria-labelledby="sd-sequence">
+    <div>
+      <p class="sd-kicker">Project coordination</p>
+      <h2 id="sd-sequence">Drawing releases that follow your erection sequence</h2>
+      <p>For a phased job, the concrete team may need anchor layouts weeks before the shop needs beam details. We plan for those dates separately.</p>
+    </div>
+    <ol>
+      <li><h3>Set the scope and schedule</h3><p>Confirm the current drawing set, connection responsibilities, client standards, review milestones and priority steel packages.</p></li>
+      <li><h3>Model and check the details</h3><p>Review interfaces, fit-up, bolt access and field connections. Track unresolved questions by location and release package.</p></li>
+      <li><h3>Track approvals and revisions</h3><p>Submit drawings for review, incorporate comments and identify changes by revision. Match each approved release to the shop and field sequence.</p></li>
+    </ol>
+  </section>
+  <section id="pemb" class="sd-width sd-pemb" aria-labelledby="sd-metal">
+    <div>
+      <h2 id="sd-metal">Pre-engineered metal buildings (PEMB)</h2>
+      <p>For warehouses, schools and sports facilities, we coordinate supplier framing, openings, reactions and anchor rod layouts with the foundation design. We identify who supplies secondary steel and who details connections to adjacent structures.</p>
+    </div>
+    <a class="sd-link" href="contact.html?service=pemb#contact-form">Discuss a PEMB project <span aria-hidden="true">→</span></a>
+  </section>
+  <section class="sd-quote" aria-labelledby="sd-start">
+    <div class="sd-width">
+      <div>
+        <h2 id="sd-start">Request a steel detailing proposal</h2>
+        <p>Tell us the project location, approximate tonnage, scope and first release date. We’ll confirm what drawings and model files we need and arrange a way to share them securely.</p>
+      </div>
+      <a class="btn btn-primary" href="contact.html?service=steel#contact-form">Start an inquiry <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><img src="polaris_logo.png" alt="Polaris Bridge Engineering"/></div>
+        <p class="footer-desc">Bridge and structural engineering, steel detailing and BIM coordination across the Mid-Atlantic and Northeast.</p>
+        <a href="Polaris_Capability_Statement.pdf" class="btn btn-accent-outline" style="font-size:0.68rem;padding:8px 16px;" download>Download Capability Statement</a>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#bridge">Bridge Design</a></li>
+          <li><a href="services.html#inspection">Bridge Inspection</a></li>
+          <li><a href="services.html#structural">Structural Engineering</a></li>
+          <li><a href="steel-detailing.html">Steel Detailing &amp; BIM</a></li>
+          <li><a href="services.html#commercial">Commercial Building</a></li>
+          <li><a href="services.html#construction">Shoring &amp; Jacking</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <div class="footer-contact-item office-location">Vienna, VA 22182</div>
+        <div class="footer-contact-item">📞 <a href="tel:7324917038">732.491.7038</a></div>
+        <div class="footer-contact-item">✉️ <a href="mailto:info@polarisbridgeengineering.com">info@polarisbridgeengineering.com</a></div>
+        <div class="footer-contact-item" style="flex-direction:column;gap:4px;">
+          <span>Service area</span>
+          <span>VA • MD • DC • NY • NJ</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copyright">© 2026 Polaris Bridge Engineering &amp; Consulting, LLC. All rights reserved.</p>
+      <span class="footer-certs">Certified DBE/MBE — Virginia | PE Licensed: VA • MD • DC • NY • NJ</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
