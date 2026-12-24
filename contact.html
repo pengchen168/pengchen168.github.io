@@ -392,7 +392,8 @@
               <option value="structural">Structural Engineering</option>
               <option value="steel">Steel Design &amp; Tekla Detailing</option>
               <option value="bim">BIM &amp; Quantity Checks</option>
-              <option value="pemb">PEMB Design &amp; Coordination</option>
+              <option value="pemb">PEMB Design &amp; Detailing</option>
+              <option value="plant">Industrial Plant Steel Detailing</option>
               <option value="shoring">Shoring / Jacking / Construction Support</option>
               <option value="teaming">DBE/MBE Teaming Opportunity</option>
               <option value="other">Other / Not Sure</option>
@@ -553,15 +554,23 @@ contactForm.addEventListener('submit', async function (event) {
 </script>
 
 <script>
-{const choice=new URLSearchParams(location.search).get('service');
-if (['steel','bim','pemb'].includes(choice)) {
-  contactForm.elements.service.value=choice;
-  const prompts = {
-    steel: 'Tell us which steel packages you need, approximate tonnage and the first drawing release date.',
-    bim: 'Describe the models, trades to coordinate and your next review date.',
-    pemb: 'Describe the building size, intended use, supplier scope and bid date.'
-  };
-  document.querySelector('.form-subhead').textContent = prompts[choice];
-}}
+{
+  const service = contactForm.elements.service;
+  const intro = document.querySelector('.form-subhead');
+  const original = intro.textContent;
+  const prompts = new Map([
+    ['steel', 'Tell us which steel packages you need, approximate tonnage and the first drawing release date.'],
+    ['bim', 'Describe the models, trades to coordinate and your next review date.'],
+    ['pemb', 'Tell us the building span, length, eave height, supplier scope and bid date.'],
+    ['plant', 'Describe the production area, equipment supports, platforms or stairs you need and the first release date.']
+  ]);
+  const choice = new URLSearchParams(location.search).get('service');
+  if (prompts.has(choice)) service.value = choice;
+  function showScope() {
+    intro.textContent = prompts.get(service.value) || original;
+  }
+  showScope();
+  service.addEventListener('change', showScope);
+}
 </script></body>
 </html>

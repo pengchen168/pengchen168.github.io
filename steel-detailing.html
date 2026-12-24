@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Steel Detailing &amp; Tekla BIM Modeling | Polaris Bridge Engineering</title>
-<meta name="description" content="Tekla Structures modeling, steel shop and erection drawings, connection design, clash detection and quantity checks for fabricators, erectors and contractors.">
+<title>PEMB &amp; Industrial Steel Detailing | Polaris Bridge Engineering</title>
+<meta name="description" content="Tekla Structures modeling for pre-engineered metal buildings (PEMB) and plastics manufacturing plants. Shop drawings, erection plans and BIM coordination.">
 <link rel="canonical" href="https://www.polarisbridgeengineering.com/steel-detailing.html">
-<meta property="og:title" content="Steel Detailing &amp; Tekla BIM Modeling | Polaris Bridge Engineering">
-<meta property="og:description" content="Tekla Structures modeling, steel shop and erection drawings, connection design, clash detection and quantity checks for fabricators, erectors and contractors.">
+<meta property="og:title" content="PEMB &amp; Industrial Steel Detailing | Polaris Bridge Engineering">
+<meta property="og:description" content="Tekla Structures modeling for pre-engineered metal buildings (PEMB) and plastics manufacturing plants. Shop drawings, erection plans and BIM coordination.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.polarisbridgeengineering.com/steel-detailing.html">
-<meta property="og:image" content="https://www.polarisbridgeengineering.com/steel-frame.webp">
-<meta property="og:image:alt" content="Illustration of a braced structural steel frame with stairs">
+<meta property="og:image" content="https://www.polarisbridgeengineering.com/steel-pemb.webp">
+<meta property="og:image:alt" content="Illustration of a pre-engineered metal building with tapered rigid frames">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -24,7 +24,8 @@
     "Shop and erection drawings",
     "BIM coordination",
     "Connection design",
-    "PEMB coordination"
+    "Pre-engineered metal building (PEMB) detailing",
+    "Plastics manufacturing plant steel detailing"
   ],
   "provider": {
     "@type": "Organization",
@@ -43,8 +44,8 @@
 <link rel="preconnect" crossorigin href="https://fonts.gstatic.com"/>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="styles.css?v=steel1"/>
-<link rel="stylesheet" href="steel.css">
-<script defer src="steel.js"></script>
+<link rel="stylesheet" href="steel.css?v=industry1">
+<script defer src="steel.js?v=industry1"></script>
 </head>
 <body class="page-offset">
 <a href="#main" class="skip-main">Skip to content</a>
@@ -65,31 +66,64 @@
   </div>
 </nav>
 <main id="main">
-  <section class="sd-hero">
-    <div class="sd-width sd-split">
-      <div class="sd-intro">
-        <p class="sd-kicker">Structural steel services</p>
-        <h1>Steel Detailing<br><span>&amp; BIM Modeling</span></h1>
-        <p>Polaris builds Tekla Structures models and prepares shop and erection drawings for fabricators, erectors and general contractors. We follow your shop standards and plan drawing releases around your fabrication and erection dates.</p>
-        <div class="sd-links">
-          <a class="btn btn-primary" href="contact.html?service=steel#contact-form">Request a quote <span aria-hidden="true">→</span></a>
-          <a class="sd-link" href="#deliverables">View deliverables <span aria-hidden="true">↓</span></a>
+  <section class="sd-hero" id="models" aria-labelledby="sd-heading">
+    <div class="sd-width">
+      <div class="sd-lead">
+        <div class="sd-intro">
+          <p class="sd-kicker">PEMB &amp; industrial steel</p>
+          <h1 id="sd-heading">Steel Detailing<br><span>&amp; BIM Modeling</span></h1>
+        </div>
+        <div class="sd-overview">
+          <p>Polaris builds Tekla Structures models and prepares shop and erection drawings for steel fabricators, erectors and contractors. We follow your shop standards and schedule each release around fabrication and erection.</p>
+          <div class="sd-links">
+            <a class="btn btn-primary" href="contact.html?service=steel#contact-form">Request a quote <span aria-hidden="true">→</span></a>
+            <a class="sd-link" href="#deliverables">View deliverables <span aria-hidden="true">↓</span></a>
+          </div>
         </div>
       </div>
-      <figure class="sd-figure">
-        <div class="sd-scene">
-          <a href="steel-frame.webp" class="sd-zoom" aria-label="Enlarge steel frame illustration">
-            <img id="example-image" src="steel-frame.webp" width="1920" height="1440" fetchpriority="high" alt="Two-story steel frame with bracing, an access stair and two beams highlighted in gold">
-            <svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="6.6"/><path d="M15 15l6 6M10 7v6m-3-3h6"/></svg>
-          </a>
-        </div>
-        <div class="sd-options" role="group" aria-label="Choose a model illustration">
-          <a href="steel-frame.webp" aria-current="true" data-caption="Steel frame with bracing, stairs and highlighted beams" data-alt="Two-story steel frame with bracing, an access stair and two beams highlighted in gold">Steel frame</a>
-          <a href="steel-joint.webp" data-caption="Bolted beam-to-column connection" data-alt="Bolted connection angles in gold attach the light blue beam web to a dark blue column">Connection</a>
-          <a href="steel-coordination.webp" data-caption="Duct and pipe clearances below the framing" data-alt="A teal air duct and two pipes routed beneath the beams in a structural steel bay">MEP routing</a>
-        </div>
-        <figcaption aria-live="polite">Illustration · <span>Steel frame with bracing, stairs and highlighted beams</span></figcaption>
-      </figure>
+      <div class="sd-studies" aria-label="Illustrative steel models" role="group">
+        <article class="sd-study" id="pemb" aria-labelledby="pemb-title">
+          <figure class="sd-figure">
+            <div class="sd-scene">
+              <a class="sd-zoom" href="steel-pemb.webp" aria-label="Enlarge illustration of PEMB · Full building with the overhead door opening highlighted in gold">
+                <img src="steel-pemb.webp" width="1920" height="1440" fetchpriority="high" alt="PEMB with a framed overhead door, roof purlins, wall girts and X-bracing">
+                <svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="6.6"/><path d="M15 15l6 6M10 7v6m-3-3h6"/></svg>
+              </a>
+            </div>
+            <div class="sd-options" role="group" aria-label="Pre-engineered metal buildings (PEMB) views">
+              <a href="steel-pemb.webp" aria-current="true" data-caption="PEMB · Full building with the overhead door opening highlighted in gold" data-alt="PEMB with a framed overhead door, roof purlins, wall girts and X-bracing">Full building</a>
+              <a href="steel-pemb-frames.webp" data-caption="PEMB · Tapered rigid frames and column bases" data-alt="Exposed columns and tapered rafters of the clear-span metal building">Rigid frames</a>
+            </div>
+            <figcaption class="sd-sr" aria-live="polite">Illustration · <span>PEMB · Full building with the overhead door opening highlighted in gold</span></figcaption>
+          </figure>
+          <div class="sd-study-copy">
+            <h2 id="pemb-title">Pre-engineered metal buildings (PEMB)</h2>
+            <p>We model tapered rigid frames, roof purlins, wall girts and bracing for warehouses, workshops and sports halls. Before fabrication, we check door clearances and coordinate anchor rod layouts with the building supplier and foundation engineer.</p>
+            <a class="sd-link" href="contact.html?service=pemb#contact-form">Request a PEMB quote <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="sd-study" id="plastics" aria-labelledby="plastics-title">
+          <figure class="sd-figure">
+            <div class="sd-scene">
+              <a class="sd-zoom" href="steel-plant.webp" aria-label="Enlarge illustration of Plastics manufacturing plant · Building frame and access steel">
+                <img src="steel-plant.webp" width="1920" height="1440" fetchpriority="high" alt="Industrial steel building with braced bays and an external access platform and stair">
+                <svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="6.6"/><path d="M15 15l6 6M10 7v6m-3-3h6"/></svg>
+              </a>
+            </div>
+            <div class="sd-options" role="group" aria-label="Plastics manufacturing plant views">
+              <a href="steel-plant.webp" aria-current="true" data-caption="Plastics manufacturing plant · Building frame and access steel" data-alt="Industrial steel building with braced bays and an external access platform and stair">Full building</a>
+              <a href="steel-plant-platform.webp" data-caption="Plastics manufacturing plant · Platform and access stairs" data-alt="Isolated equipment platform with stair flights, landings and guardrails">Platform &amp; stairs</a>
+            </div>
+            <figcaption class="sd-sr" aria-live="polite">Illustration · <span>Plastics manufacturing plant · Building frame and access steel</span></figcaption>
+          </figure>
+          <div class="sd-study-copy">
+            <h2 id="plastics-title">Plastics manufacturing plant</h2>
+            <p>We detail plant framing, mezzanines and access stairs around production equipment. For a resin hopper platform like the one shown, we check support locations, pipe clearances and maintenance access before issuing shop and erection drawings.</p>
+            <a class="sd-link" href="contact.html?service=plant#contact-form">Request a plant steel quote <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      </div>
+      <p class="sd-note">These illustrations show typical detailing scopes. Each project follows the client’s drawings and specifications.</p>
     </div>
   </section>
   <dialog class="sd-dialog" aria-labelledby="sd-enlarged-caption">
@@ -129,9 +163,19 @@
   </section>
   <section class="sd-example" id="bim" aria-labelledby="sd-check">
     <div class="sd-width sd-split">
-      <figure>
-        <img src="steel-coordination.webp" alt="An example steel bay with ductwork, hangers and piping running below the framing" loading="lazy" width="1920" height="1440">
-        <figcaption>Coordination example · Ductwork and piping below steel</figcaption>
+      <figure class="sd-figure">
+        <div class="sd-scene">
+          <a href="steel-coordination.webp" class="sd-zoom" aria-label="Enlarge MEP coordination illustration">
+            <img src="steel-coordination.webp" width="1920" height="1440" loading="lazy" alt="A teal air duct and two pipes routed beneath the beams in a structural steel bay">
+            <svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="6.6"/><path d="M15 15l6 6M10 7v6m-3-3h6"/></svg>
+          </a>
+        </div>
+        <div class="sd-options" role="group" aria-label="Additional detailing examples">
+          <a href="steel-frame.webp" data-caption="Steel frame with bracing, stairs and highlighted beams" data-alt="Two-story steel frame with bracing, an access stair and two beams highlighted in gold">Steel frame</a>
+          <a href="steel-joint.webp" data-caption="Bolted beam-to-column connection" data-alt="Bolted connection angles in gold attach the light blue beam web to a dark blue column">Connection</a>
+          <a href="steel-coordination.webp" aria-current="true" data-caption="Duct and pipe clearances below the framing" data-alt="A teal air duct and two pipes routed beneath the beams in a structural steel bay">MEP routing</a>
+        </div>
+        <figcaption aria-live="polite">Illustration · <span>Duct and pipe clearances below the framing</span></figcaption>
       </figure>
       <div>
         <p class="sd-kicker">BIM coordination &amp; clash detection</p>
@@ -153,13 +197,6 @@
       <li><h3>Model and check the details</h3><p>Review interfaces, fit-up, bolt access and field connections. Track unresolved questions by location and release package.</p></li>
       <li><h3>Track approvals and revisions</h3><p>Submit drawings for review, incorporate comments and identify changes by revision. Match each approved release to the shop and field sequence.</p></li>
     </ol>
-  </section>
-  <section id="pemb" class="sd-width sd-pemb" aria-labelledby="sd-metal">
-    <div>
-      <h2 id="sd-metal">Pre-engineered metal buildings (PEMB)</h2>
-      <p>For warehouses, schools and sports facilities, we coordinate supplier framing, openings, reactions and anchor rod layouts with the foundation design. We identify who supplies secondary steel and who details connections to adjacent structures.</p>
-    </div>
-    <a class="sd-link" href="contact.html?service=pemb#contact-form">Discuss a PEMB project <span aria-hidden="true">→</span></a>
   </section>
   <section class="sd-quote" aria-labelledby="sd-start">
     <div class="sd-width">
